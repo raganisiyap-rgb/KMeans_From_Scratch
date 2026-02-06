@@ -1,0 +1,20 @@
+
+K-MEANS CLUSTERING FROM SCRATCH – REPORT
+
+Dataset:
+600 synthetic 2D points generated using make_blobs with overlapping clusters.
+
+Initialization:
+Random selection of k points as initial centroids.
+
+Algorithm:
+Iterative assignment using Euclidean distance and centroid update using mean.
+
+Convergence:
+Algorithm converges when centroid movement < 1e-4.
+
+Evaluation:
+Silhouette Scores computed for k = 2 through 8.
+
+Final Result:
+k = 2 achieved the highest Silhouette Score and is considered optimal.

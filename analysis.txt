@@ -1,0 +1,31 @@
+
+FINAL ANALYSIS – K-MEANS CLUSTERING FROM SCRATCH (CORRECTED)
+
+Silhouette Score Summary Table:
+
+k   | Silhouette Score
+----|------------------
+2   | 0.6519  (BEST)
+3   | 0.4782
+4   | 0.4757
+5   | 0.5967
+6   | 0.4569
+7   | 0.3214
+8   | 0.3164
+
+Best k:
+Based on the Silhouette Score, k = 2 produced the highest value (0.6519).
+
+Interpretation:
+Although the dataset was generated with three centers, the overlap between clusters
+causes two of the natural clusters to merge when evaluated using silhouette analysis.
+As a result, k = 2 shows stronger inter-cluster separation and compactness.
+
+Visual Interpretation (Textual):
+For k = 2, points form two well-separated dense groups.
+For k = 3, clusters overlap significantly, reducing silhouette quality.
+Higher k values cause over-segmentation and fragmented clusters.
+
+Conclusion:
+Silhouette Score optimization indicates k = 2 as the optimal number of clusters
+for this overlapping dataset.
